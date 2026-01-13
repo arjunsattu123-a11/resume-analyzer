@@ -1,0 +1,43 @@
+2025-10-23 16:22:41,908 - WARNING - logger.py           :49   - Logging setup complete.
+2025-10-23 16:22:41,941 - ERROR   - db_utils.py         :31   - Failed to initialize DB engine: No module named 'cx_Oracle'
+Traceback (most recent call last):
+  File "e:\VASGW_socket\db_utils.py", line 12, in __init__
+    self.engine = create_engine(
+                  ~~~~~~~~~~~~~^
+        connection_url,
+        ^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        pool_pre_ping=True,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<string>", line 2, in create_engine
+  File "C:\Users\sreesaireddy.induru\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\util\deprecations.py", line 281, in warned
+    return fn(*args, **kwargs)  # type: ignore[no-any-return]
+  File "C:\Users\sreesaireddy.induru\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\engine\create.py", line 617, in create_engine
+    dbapi = dbapi_meth(**dbapi_args)
+  File "C:\Users\sreesaireddy.induru\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\dialects\oracle\cx_oracle.py", line 1168, in import_dbapi
+    import cx_Oracle
+ModuleNotFoundError: No module named 'cx_Oracle'
+2025-10-23 18:49:21,798 - WARNING - logger.py           :49   - Logging setup complete.
+2025-10-23 18:49:22,778 - ERROR   - db_utils.py         :31   - Failed to initialize DB engine: No module named 'cx_Oracle'
+Traceback (most recent call last):
+  File "e:\VASGW_socket\db_utils.py", line 12, in __init__
+    self.engine = create_engine(
+                  ~~~~~~~~~~~~~^
+        connection_url,
+        ^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        pool_pre_ping=True,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<string>", line 2, in create_engine
+  File "C:\Users\sreesaireddy.induru\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\util\deprecations.py", line 281, in warned
+    return fn(*args, **kwargs)  # type: ignore[no-any-return]
+  File "C:\Users\sreesaireddy.induru\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\engine\create.py", line 617, in create_engine
+    dbapi = dbapi_meth(**dbapi_args)
+  File "C:\Users\sreesaireddy.induru\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\dialects\oracle\cx_oracle.py", line 1168, in import_dbapi
+    import cx_Oracle
+ModuleNotFoundError: No module named 'cx_Oracle'
+2025-10-23 18:49:48,307 - WARNING - logger.py           :49   - Logging setup complete.
